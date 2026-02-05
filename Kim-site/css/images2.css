@@ -1,0 +1,29 @@
+.image-page-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.page-text {
+    flex: 1;
+    max-width: 250px;
+    color: white;
+}
+
+.page-images {
+    flex: 3;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.page-images img {
+    width: 450px;
+    height: auto;
+    border-radius: 6px;
+}
+
+
+h2 {
+    color: white;
+}
